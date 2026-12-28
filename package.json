@@ -1,0 +1,23 @@
+{
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "test": "node --test scripts/tests.mjs",
+    "build": "esbuild src/box.js --bundle --minify --format=esm --outfile=public/box.js",
+    "pages": "node scripts/pages.mjs",
+    "release": "npm run build && npm run pages && node scripts/release.mjs"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "0.6.4",
+    "esbuild": "0.28.2",
+    "fflate": "0.8.2",
+    "three": "0.187.0"
+  },
+  "name": "velvet-crumb",
+  "description": "A Pakistani cookie boutique with a 3D mix box, gift collections and order tracking.",
+  "private": true,
+  "type": "module",
+  "license": "GPL-3.0-or-later",
+  "engines": {
+    "node": ">=24"
+  }
+}
