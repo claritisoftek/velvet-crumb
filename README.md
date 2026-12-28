@@ -1,6 +1,8 @@
 # Velvet Crumb
 
-[Hatchable store](https://velvet-crumb.hatchable.site) · [3D box](docs/box.jpg) · [Mobile](docs/mobile.jpg) · [Manager preview](docs/admin.jpg)
+**[Visit the live demo ↗](https://claritisoftek.github.io/velvet-crumb/)** · [Admin preview](https://claritisoftek.github.io/velvet-crumb/admin/) · [3D box](docs/box.jpg) · [Mobile](docs/mobile.jpg)
+
+Try building a box, checking out with sample details and tracking a demo order in the same tab. GitHub Pages runs this preview in your browser. The [Hatchable store](https://velvet-crumb.hatchable.site) and its [private manager](https://velvet-crumb.hatchable.site/admin) handle live orders and catalog changes.
 
 A bakery for Pakistan with a layered cookie carousel, a six-cookie gift box that you can turn and open, and server-validated cash-on-delivery orders. Explore 36 bakes priced in PKR. Save a box as a printable SVG, build a WhatsApp message from the bag, or follow an order with its receipt number and checkout email.
 
